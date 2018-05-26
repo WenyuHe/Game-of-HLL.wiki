@@ -9,5 +9,7 @@ Welcome to the Game-of-HLL wiki!
 [testGraph(a project to test your picture)](https://github.com/WenyuHe/Game-of-HLL/blob/master/testGraph.zip)
 
 5.26.
+
 [Li Fangyi's first version of game2](https://github.com/WenyuHe/Game-of-HLL/blob/master/MoleWorld.zip)
+
 [He Wenyu's first version of game3](https://github.com/WenyuHe/Game-of-HLL/blob/master/game3_ori.zip)
