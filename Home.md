@@ -1,17 +1,23 @@
 Welcome to the Game-of-HLL wiki!
 
---------------------After the first discussion----------------------
+--------------------第一次讨论----------------------
 
 5.16.
 
-[Outline of Game](https://github.com/WenyuHe/Game-of-HLL/blob/a925a9caa10d9cebba36be592c3c3d61c400b475/摩尔与小猪佩奇的庄园争夺战.docx)
+[游戏大纲](https://github.com/WenyuHe/Game-of-HLL/blob/a925a9caa10d9cebba36be592c3c3d61c400b475/摩尔与小猪佩奇的庄园争夺战.docx)
 
 5.23.
 
-[testGraph(a project to test your picture)](https://github.com/WenyuHe/Game-of-HLL/blob/master/testGraph.zip)
+[图片尺寸测试](https://github.com/WenyuHe/Game-of-HLL/blob/master/testGraph.zip)
 
 5.26.
 
-[Li Fangyi's first version of game2](https://github.com/WenyuHe/Game-of-HLL/blob/master/MoleWorld.zip)
+[game2_1.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/MoleWorld.zip)
 
-[He Wenyu's first version of game3](https://github.com/WenyuHe/Game-of-HLL/blob/master/game3_ori.zip)
+[game3_1.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/game3_ori.zip)
+钓鱼->抱鱼->放鱼
+
+5.30.
+
+[game3_2.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/game3_2.0ver.zip)
+增加小猪，并在完成本关卡后消失一个小猪
