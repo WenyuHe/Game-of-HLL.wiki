@@ -38,4 +38,24 @@ Welcome to the Game-of-HLL wiki!
 6.2.
 
 [game1_2.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/bubble_room1.zip)
-有bug
+游戏规则有bug
+
+6.4.
+
+[game1_3.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/bubble_room2.zip)
+
+[game2_2.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/MoleWorld.zip)
+基本完成功能，完善了结束时的对话框与血条
+
+6.5.
+
+[game1_4.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/bubble_room3.zip)
+
+6.7.
+
+[game1_5.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/bubble_room1.zip)
+加上了音乐
+
+[game2_3.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/MoleWorld1.zip)
+加上了音乐
+
