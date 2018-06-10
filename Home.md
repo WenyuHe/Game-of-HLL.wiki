@@ -67,3 +67,6 @@ Welcome to the Game-of-HLL wiki!
 [game2+game3_1.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/game2%2Bgame3.zip)
 game2和game3的整合，整合相同与不同的类，调整MainWindow，完成了场景转换，初步写好游戏总存档，写好登录界面
 
+6.10.
+
+[final_ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/mole3.zip)
