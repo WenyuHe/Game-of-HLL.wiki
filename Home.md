@@ -69,4 +69,13 @@ game2和game3的整合，整合相同与不同的类，调整MainWindow，完成
 
 6.10.
 
-[final_ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/mole3.zip)
+[final_1.0ver](https://github.com/WenyuHe/Game-of-HLL/blob/master/mole3.zip)
+
+6.18.
+
+[final_2.0ver](https://pan.baidu.com/s/1tOM8gDc5zSl4rljXLFFZSQ)
+添加游戏开始与结束时的剧情提示对话框
+
+[PPT](https://github.com/WenyuHe/Game-of-HLL/blob/master/Home%20defense.pptx)
+
+[video of game](https://v.youku.com/v_show/id_XMzY2Njg4MDEwOA==.html?spm=a2h3j.8428770.3416059.1)
